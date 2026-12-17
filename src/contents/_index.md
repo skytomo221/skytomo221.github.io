@@ -13,6 +13,7 @@ date: 2022-11-11T18:34:14+09:00
 - [シピルカくん集会](https://x.com/Shipilka_club)・スタッフ
 - [非公式真冬ちゃん集会](https://x.com/Mafuyu_VRChat)・モデレーター
 - [SCJ（日本言語製作共同研究会）](https://x.com/SCJ_account)・上層部
+- [言語処理系集会](https://vrc-ta-hub.com/community/110/)・主催者
 
 #### 登壇
 
