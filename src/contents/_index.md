@@ -44,6 +44,7 @@ date: 2022-11-11T18:34:14+09:00
   - [第3回シピルカくん撮影会](https://x.com/Shipilka_club/status/1967919588987072949)
   - [シピルカフォトコン](https://x.com/Shipilka_club/status/2073974270737485834)
   - [シピルカくんクリスマス集会](https://x.com/Shipilka_club/status/2003658135442010423)
+  - [第12回シピルカくん集会](https://x.com/Shipilka_club/status/2111072167140159762)
   - [第11回シピルカくん集会](https://x.com/Shipilka_club/status/2058262844786040895)
   - [第10回シピルカくん集会](https://x.com/Shipilka_club/status/2024461464682352806)
   - [第9回シピルカくん集会](https://x.com/Shipilka_club/status/2007825201376182374)
